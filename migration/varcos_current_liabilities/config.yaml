@@ -1,0 +1,19 @@
+DATABASE:
+  host: 10.3.181.202
+  port: 5434
+  db_name: varcos
+  schema: public
+  username: !ENV ${DB_PARAGON_USER}
+  password: !ENV ${DB_PARAGON_PASS}
+
+DATA:
+  window: YEAR
+
+EXPORT:
+  chunksize: 500000
+
+SHAREPOINT:
+  client_id: !ENV ${ONEDRIVE_CLIENTID}
+  client_secret: !ENV ${ONEDRIVE_CLIENTSECRET_VAL}
+  tenant_id: !ENV ${ONEDRIVE_TENANTID}
+  site_url: paracorpgroup.sharepoint.com:/sites/ey

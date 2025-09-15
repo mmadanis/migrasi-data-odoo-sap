@@ -1,0 +1,19 @@
+DATABASE:
+  host: 10.3.181.207
+  port: 5432
+  db_name: parama
+  schema: public
+  table: 
+  username: readonly
+  password: ptidotnet
+DATA:
+  window: QUARTER
+  variables:
+    - aat.name:
+      - Credit Card
+     
+
+EXPORT:
+  chunksize: 500000
+
+# DON'T REMOVE THIS FILE AS THIS FILE IS USED FOR UNIT TESTING
